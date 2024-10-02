@@ -7,9 +7,9 @@
     "node": ">=18.18.0 <19.0.0"
   },
   "scripts": {
-    "build": "rimraf ./build && tsc ",
-    "dev": "npm run build && nodemon build/index.js",
-    "start": "node build/index.js --ignore-engines"
+    "build": "node init && rimraf ./build && tsc",
+    "dev": "node init && npm run build && nodemon build/index.js",
+    "start": "node init && node build/index.js --ignore-engines"
   },
   "keywords": [],
   "author": "",
@@ -44,6 +44,7 @@
     "jsonwebtoken": "^9.0.2",
     "libreoffice-convert": "^1.5.1",
     "multer": "^1.4.5-lts.1",
+    "node-fetch": "^3.3.2",
     "nodemailer": "^6.9.7",
     "zod": "^3.23.8"
   }
